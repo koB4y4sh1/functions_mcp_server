@@ -1,0 +1,8 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "ENABLE_DEBUGPY": "1", // 1の場合は開発用モードで起動
+    "DEBUGPY_PORT": "9091" // 設定しない場合はデフォルトの5678
+  }
+}

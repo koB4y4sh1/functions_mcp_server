@@ -1,0 +1,12 @@
+{
+    "servers": {
+        "Remote-Calculator-MCP": {
+            "type": "http",
+            "url": "http://localhost:7071/mcp",
+            "headers": {
+                "x-functions-key": "{DEFAULT_KEY}",
+                "Authorization": "Bearer token"
+            }
+        }
+    }
+}
